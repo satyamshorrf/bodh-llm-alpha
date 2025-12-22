@@ -16,28 +16,29 @@
 
 ---
 
-### 🔧 Important Notes (GitHub + Hugging Face)
-
-* GitHub **automatically anchors** headings (`##`)
-* Emoji ke saath bhi anchor **proper kaam karta hai**
-* Agar heading change karoge → TOC link bhi update karna
-
 ---
 
+<h1 align="center">💬 Bodh LLM Alpha 🚀</h1>
 
+<p align="center"><i>Open-Source Indian LLM Project</i></p>
 
+<p align="center">
+  <a href="https://huggingface.co/spaces/satyamshorrf/bodh-llm-alpha">
+    <img src="https://img.shields.io/badge/HuggingFace-Space-yellow?logo=huggingface" />
+  </a>
+  <a href="https://huggingface.co/satyamshorrf/bodh-llm-alpha">
+    <img src="https://img.shields.io/badge/HuggingFace-Model-orange?logo=huggingface" />
+  </a>
+  <a href="https://github.com/satyamshorrf/bodh-llm-alpha">
+    <img src="https://img.shields.io/badge/GitHub-Repo-black?logo=github" />
+  </a>
+  <a href="https://www.apache.org/licenses/LICENSE-2.0">
+    <img src="https://img.shields.io/badge/License-Apache%202.0-blue" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.10+-blue" />
+  <img src="https://img.shields.io/badge/Gradio-UI-orange" />
+</p>
 
----
-
-# 💬 **Bodh LLM Alpha** 🚀
-
-*(Open-Source Indian LLM Project)*
-
-[![Hugging Face Space](https://img.shields.io/badge/HuggingFace-Space-yellow?logo=huggingface)](https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE)
-[![Model](https://img.shields.io/badge/HuggingFace-Model-orange?logo=huggingface)](https://huggingface.co/YOUR_USERNAME/YOUR_MODEL)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue)](https://www.apache.org/licenses/LICENSE-2.0)
-[![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://www.python.org/)
-[![Gradio](https://img.shields.io/badge/Gradio-UI-orange)](https://gradio.app/)
 
 <div align="center">
 <img width="1920" height="544" alt="2" src="https://github.com/user-attachments/assets/e28502d7-33ab-45fa-a77b-7a9d7ad1f44f" />
@@ -67,11 +68,12 @@ The goal is to build an **India-centric, transparent, and extensible AI system**
 
 ## 📦 Model Downloads
 
-| Resource         | Link                                                                                               |
-| ---------------- | -------------------------------------------------------------------------------------------------- |
-| 🤗 Model Weights | [https://huggingface.co/YOUR_USERNAME/YOUR_MODEL](https://huggingface.co/YOUR_USERNAME/YOUR_MODEL) |
-| 📁 Dataset       | [https://huggingface.co/datasets/YOUR_DATASET](https://huggingface.co/datasets/YOUR_DATASET)       |
-| 🧪 Training Code | [https://github.com/YOUR_GITHUB_REPO](https://github.com/YOUR_GITHUB_REPO)                         |
+| Resource             | Link                                                                                    |
+| -------------------- | --------------------------------------------------------------------------------------- |
+| 🤗 **Model Weights** | 👉 [Visit Model](https://huggingface.co/spaces/satyamshorrf/bodh-llm-alpha)             |
+| 📁 **Dataset**       | 👉 [Visit Dataset](https://huggingface.co/datasets/satyamshorrf/bodh_llm_alpha_dataset) |
+| 🧪 **Training Code** | 👉 [Visit GitHub](https://github.com/satyamshorrf/bodh-llm-alpha)                       |
+
 
 ---
 
@@ -92,15 +94,13 @@ The goal is to build an **India-centric, transparent, and extensible AI system**
 
 ### 🔗 Live Chat Website
 
-👉 **Hugging Face Space**
-[https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE](https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE)
-
+| 🤗**Hugging Face Space**👉 | [Visit Model](https://huggingface.co/spaces/satyamshorrf/bodh-llm-alpha)  
 ### 🔌 API Usage (Inference API)
 
 ```python
 from huggingface_hub import InferenceClient
 
-client = InferenceClient("YOUR_USERNAME/YOUR_MODEL")
+client = InferenceClient("satyamshorrf/bodh-llm-alpha")
 
 response = client.text_generation(
     "भारत का भविष्य AI में कैसा है?"
@@ -116,7 +116,7 @@ print(response)
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/satyamshorrf/bodh-llm-alpha.git
 cd YOUR_REPO
 ```
 
